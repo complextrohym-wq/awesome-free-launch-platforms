@@ -47,6 +47,7 @@ No launch-day spike, but a listing keeps working for months when people search f
 - [Launching Next](https://www.launchingnext.com/submit/) - Long-running startup directory. Free submission, reviewed daily, emailed if published. $99 for review within one business day.
 - [SaaSHub](https://www.saashub.com/services/submit) - Software alternatives marketplace. Free submission with approval; list your competitors or it goes to the bottom of the queue. No unreleased products, waitlist pages, free subdomains or non-English products.
 - [Startup Fame](https://startupfa.me/pricing) - Startup directory. Free Verified plan needs their badge on your homepage; listed within about 2 weeks. Paid plans from $19/month skip the badge.
+- [Tool Index](https://toolindex.net/submit) - Directory of AI tools, SaaS and developer software. Free listing needs a link back on your site and waits about four weeks. $29.99 Instant is reviewed within 24 hours and needs no link.
 - [Turbo0](https://turbo0.com/pricing) - Startup directory. Free plan needs a link back to Turbo0 and a site with an Ahrefs Domain Rating above 10; listed within 2 weeks. Paid from $29.90 goes live right away.
 
 ## Communities
