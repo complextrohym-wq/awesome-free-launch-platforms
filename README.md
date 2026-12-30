@@ -43,6 +43,7 @@ Each launch gets several days to collect attention, which suits makers who can't
 No launch-day spike, but a listing keeps working for months when people search for a category or an alternative.
 
 - [AlternativeTo](https://alternativeto.net/faq) - Crowdsourced software alternatives. Free to add an app; every submission is moderated and the free queue can be very slow. Declines simple single-purpose tools, thin AI wrappers, non-English and unreleased apps. Optional paid priority review.
+- [Altworthy](https://altworthy.com/submit) - Software comparison directory for alternatives to Big Tech apps. Free listings require email sign-in, domain control and review. Paid spots are labeled separately.
 - [LaunchMori](https://launchmori.com/pricing) - Always-on launch directory with community votes. Free listing with editorial review, usually within 14 days; no backlink required (adding their badge is optional). Paid Publish now $9 skips the wait. *Maintained by the same team as this list, see [disclosure](#disclosure).*
 - [Launching Next](https://www.launchingnext.com/submit/) - Long-running startup directory. Free submission, reviewed daily, emailed if published. $99 for review within one business day.
 - [SaaSHub](https://www.saashub.com/services/submit) - Software alternatives marketplace. Free submission with approval; list your competitors or it goes to the bottom of the queue. No unreleased products, waitlist pages, free subdomains or non-English products.
