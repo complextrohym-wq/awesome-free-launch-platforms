@@ -46,6 +46,7 @@ No launch-day spike, but a listing keeps working for months when people search f
 - [LaunchMori](https://launchmori.com/pricing) - Always-on launch directory with community votes. Free listing with editorial review, usually within 14 days; no backlink required (adding their badge is optional). Paid Publish now $9 skips the wait. *Maintained by the same team as this list, see [disclosure](#disclosure).*
 - [Launching Next](https://www.launchingnext.com/submit/) - Long-running startup directory. Free submission, reviewed daily, emailed if published. $99 for review within one business day.
 - [SaaSHub](https://www.saashub.com/services/submit) - Software alternatives marketplace. Free submission with approval; list your competitors or it goes to the bottom of the queue. No unreleased products, waitlist pages, free subdomains or non-English products.
+- [AffiliList](https://www.affililist.com/submit) - Curated directory of 1,000+ verified SaaS, AI, and tech affiliate programs with commission rates and cookie windows.
 - [Startup Fame](https://startupfa.me/pricing) - Startup directory. Free Verified plan needs their badge on your homepage; listed within about 2 weeks. Paid plans from $19/month skip the badge.
 - [Turbo0](https://turbo0.com/pricing) - Startup directory. Free plan needs a link back to Turbo0 and a site with an Ahrefs Domain Rating above 10; listed within 2 weeks. Paid from $29.90 goes live right away.
 
